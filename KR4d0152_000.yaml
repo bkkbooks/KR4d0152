@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR4d0152/krp/v1/juan/0
+seq: 0
+front:
+  text: 欽定四庫全書集部四
+  hash: sha256:feea65c2c5f7b24c3923896ddfefeaca5f2adb12a64602844adb735e91a1782a
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4d0152_WYG_000-1a, image: WYG1129/WYG1129-0587a.png}
+body:
+  text: 建康集别集類三宋提要臣等謹案建康集八卷宋葉夢得撰夢得有春秋傳已著録陳振孫書録解題載夢得總集一百卷審是編八卷今俱不傳又載建康集十卷乃紹興八年再鎮建康時所著此本八卷與振孫所記不合書末有其孫輅題跋亦云八卷其為書録解題屢經傳寫誤以八卷為十卷抑或舊本殘缺亡其二卷後人追改輅跋以僞稱完帙則均不可考矣夢得為蔡京門客章惇姻家當過江以後公論大明不敢復噓紹述之焰而所著詩話尚尊熙寧而抑元祐往往於言外見之方回瀛奎律髓於其送嚴壻北使一詩論之頗詳然夢得本朝氏之甥猶及見張耒諸人耳濡目染終有典型故文章髙雅猶存北宋之遺風南渡以後與陳與義可以肩隨尤揚范陸諸人皆莫能及固未可以其紹聖餘黨遂掩其詞藻也乾隆四十六年二月恭校上總纂官臣紀昀臣陸錫熊臣孫士毅總校官臣陸費墀
+  hash: sha256:fd1d647551a6f94937f7a7a423d3acaa295e371bbd50446364e6d16011ed7291
+metadata:
+  title: 建康集
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 23:56:40.844521'
+  juan_title: 提要
+  source:
+    repository: kanripo
+    path: KR4d0152/KR4d0152_000.txt
+hash: sha256:e41125bcee302bd0c68e3fd50c7a307fb897fd0ac0978c9451337b9af0a8d475

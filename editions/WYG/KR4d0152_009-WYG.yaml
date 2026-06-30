@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR4d0152/WYG/v1/juan/9
+seq: 9
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 跋右先君大卿手編建康集八巻乃大父左丞紹興八年再鎮建康時所作詩文也别有總集一百巻昨已刻於吳興里舍姪凱任總司酒官來索此本欲寘諸郡庠併以年譜一巻授之庶廣其傳云嘉泰癸亥重陽日輅謹題
+  hash: sha256:731b7e651a45722a11529f2647f9784b4f276a773ab9267915c5f45a774ab14d
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4d0152_WYG_009-1a, image: WYG1129/WYG1129-0661c.png}
+metadata:
+  title: 建康集
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 23:56:40.844521'
+  juan_title: 跋
+  source:
+    repository: kanripo
+    path: KR4d0152/KR4d0152_009.txt
+hash: sha256:58b367d36085f7b1a7a086bb71810200ae997f646691f2a0f82b14b538c9848c

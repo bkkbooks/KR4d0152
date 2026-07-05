@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 跋右先君大卿手編建康集八卷乃大父左丞紹興八年再鎮建康時所作詩文也别有總集一百卷昨已刻於吳興里舍姪凱任總司酒官來索此本欲置諸郡庠併以年譜一卷授之庶廣其傳云嘉泰癸亥重陽日輅謹題
-  hash: sha256:f69c6ba148f6f6f049ba4289fba5896d62441e4e99e950efa75e225c3389d123
+  text: 跋右先君大卿手編建康集八巻乃大父左丞紹興八年再鎮建康時所作詩文也别有總集一百巻昨已刻於吳興里舍姪凱任總司酒官來索此本欲寘諸郡庠併以年譜一巻授之庶廣其傳云嘉泰癸亥重陽日輅謹題
+  hash: sha256:731b7e651a45722a11529f2647f9784b4f276a773ab9267915c5f45a774ab14d
   markers:
   - {type: page-break, offset: 0, content: '', id: KR4d0152_WYG_009-1a, image: WYG1129/WYG1129-0661c.png}
 metadata:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR4d0152/KR4d0152_009.txt
-hash: sha256:615ed00cbc5ade3da0312a24b62c0ae0e106c126c169e8f918a17741fb8447fa
+hash: sha256:985dcd85f80bce034bfe70c649b89a867da00951a54eacbc980b342a97229cae
